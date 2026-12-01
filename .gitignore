@@ -13,4 +13,4 @@ docker-compose.yml
 /wordpress/wp-content/themes/**/.sass-cache
 /wordpress/wp-content/plugins/**/*.log
 /wordpress/wp-content/ewww/debug.log
-
+*.sql
