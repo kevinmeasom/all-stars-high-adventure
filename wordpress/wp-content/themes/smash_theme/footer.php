@@ -27,6 +27,16 @@
             <div class="site-copy">
                 &COPY; <?php bloginfo( 'name' ); ?>. All Rights Reserved.
             </div>
+            <?php if ( get_field('footer_privacy_link','option') || get_field('footer_terms_link','option') ) : ?>
+                <div class="site-links">
+                    <?php if ( get_field('footer_privacy_link','option') ) : ?>
+                        <a href="<?php echo get_field('footer_privacy_link','option'); ?>">Privacy Policy <svg class="icon"><use xlink:href="#right-angle-arrow" /></svg></a>
+                    <?php endif; ?>
+                    <?php if ( get_field('footer_terms_link','option') ) : ?>
+                        <a href="<?php echo get_field('footer_terms_link','option'); ?>">Terms & Conditions <svg class="icon"><use xlink:href="#right-angle-arrow" /></svg></a>
+                    <?php endif; ?>
+                </div>
+            <?php endif; ?>
 		</div><!-- .site-info -->
 	</footer><!-- #colophon -->
 </div><!-- #page -->

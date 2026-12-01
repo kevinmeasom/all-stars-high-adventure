@@ -932,9 +932,25 @@ $breakpoints: (
     }
 
     .site-info {
-        @include flex(row, center, center);
-        margin-left: 10px;
+        @include flex(col, center, center);
         letter-spacing: 1px;
+    }
+
+    .site-links {
+        @include flex(row, center, center);
+        column-gap: 20px;
+        margin-top: 10px;
+
+        a {
+            @extend %footer_link;
+            @include flex(row, center, center);
+            column-gap: 5px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+            text-decoration: underline;
+        }
     }
 }
 
